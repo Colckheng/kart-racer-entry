@@ -1,0 +1,8 @@
+out-test/
+out/
+tmp/
+temp/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
