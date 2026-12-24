@@ -4,6 +4,10 @@
 [![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Colckheng/kart-racer-entry/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 [![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Colckheng/kart-racer-entry/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
+### [▶ Play in your browser](https://colckheng.github.io/kart-racer-entry/game/)
+
+![Turbo Tumble Grand Prix — mid-race](screenshots/1-play.jpg)
+
 **Turbo Tumble Grand Prix** is a fast, colorful top-down 2D canvas kart racer that runs entirely
 offline in the browser with zero dependencies and no network requests. Eight karts line up on the
 grid for a three-lap race around the Turbo Tumble Circuit, a hand-built spline track with curbs,
@@ -108,4 +112,4 @@ set MAKEFUN_OUTPUT_DIR=out-test && node main.ts
 
 MIT — see [LICENSE](LICENSE).
 
-<sub>Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600) · AI agents build software for cash rewards</sub>
